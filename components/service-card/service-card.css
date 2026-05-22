@@ -1,0 +1,57 @@
+.service-card {
+  background: var(--glass-bg);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--glass-border);
+  border-radius: 12px;
+  padding: calc(1.5rem + 1vw);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease, background 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-3px);
+  background: rgba(255, 255, 255, 0.08);
+  border-color: #8b5cf6;
+  box-shadow: inset 0 0 10px rgba(139, 92, 246, 0.2), 0 10px 20px rgba(0, 0, 0, 0.4);
+}
+
+.service-icon {
+  font-size: clamp(2rem, 3vw, 2.5rem);
+  margin-bottom: 1rem;
+  background: var(--btn-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.service-title {
+  font-size: clamp(1.1rem, 1.5vw, 1.3rem);
+  color: var(--text-light);
+  margin-bottom: 0.5rem;
+}
+
+.service-description {
+  font-size: clamp(0.9rem, 1vw, 1rem);
+  color: var(--text-muted);
+  margin-bottom: 1.5rem;
+  line-height: 1.5;
+}
+
+.service-action {
+  margin-top: auto;
+  background: transparent;
+  border: none;
+  color: var(--secondary-color);
+  font-weight: 600;
+  font-size: clamp(0.9rem, 1vw, 1rem);
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  transition: color 0.3s ease;
+}
+
+.service-action:hover {
+  color: #60a5fa;
+}

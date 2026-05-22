@@ -1,0 +1,100 @@
+.freelancer-card {
+  background: var(--glass-bg);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--glass-border);
+  border-radius: 12px;
+  padding: calc(1rem + 1vw);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.freelancer-card:hover {
+  transform: translateY(-5px) rotateX(5deg) rotateY(5deg);
+  box-shadow: -5px 15px 30px rgba(0, 0, 0, 0.5);
+  border-color: var(--secondary-color);
+}
+
+.freelancer-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.profile-image {
+  width: clamp(60px, 5vw, 90px);
+  height: clamp(60px, 5vw, 90px);
+  border-radius: 50%;
+  overflow: hidden;
+  background: var(--background-dark);
+}
+
+.image-placeholder {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: clamp(1.5rem, 2vw, 2rem);
+  font-weight: bold;
+  color: #fff;
+}
+
+.profile-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.freelancer-name {
+  font-size: clamp(1.1rem, 1.5vw, 1.3rem);
+  color: var(--text-light);
+  margin-bottom: 0.2rem;
+}
+
+.freelancer-rate {
+  font-size: clamp(0.9rem, 1vw, 1rem);
+  color: #10b981;
+  font-weight: 600;
+}
+
+.freelancer-stats {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 1.5rem;
+  padding: 1rem 0;
+  border-top: 1px solid var(--glass-border);
+  border-bottom: 1px solid var(--glass-border);
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.stat-value {
+  font-size: clamp(1rem, 1.2vw, 1.2rem);
+  font-weight: 700;
+  color: var(--text-light);
+}
+
+.stat-label {
+  font-size: clamp(0.7rem, 0.9vw, 0.8rem);
+  color: var(--text-muted);
+}
+
+.freelancer-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: auto;
+}
+
+.freelancer-actions button {
+  flex: 1;
+  padding: 0.5rem;
+  font-size: clamp(0.8rem, 1vw, 0.9rem);
+}

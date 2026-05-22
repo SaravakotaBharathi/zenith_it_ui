@@ -1,0 +1,86 @@
+.collaborated-section {
+  padding: 4rem 0;
+  border-top: 1px solid var(--glass-border);
+  margin-top: 2rem;
+  overflow: hidden;
+  text-align: center;
+}
+
+.collaborated-title {
+  color: var(--text-muted);
+  font-size: clamp(1.2rem, 1.5vw, 1.5rem);
+  margin-bottom: 2rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.companies-marquee {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Gradient masking for smooth fade on edges */
+.companies-marquee::before,
+.companies-marquee::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  width: 100px;
+  height: 100%;
+  z-index: 2;
+}
+
+.companies-marquee::before {
+  left: 0;
+  background: linear-gradient(to right, var(--background-dark) 0%, transparent 100%);
+}
+
+.companies-marquee::after {
+  right: 0;
+  background: linear-gradient(to left, var(--background-dark) 0%, transparent 100%);
+}
+
+.companies-track {
+  display: flex;
+  width: max-content;
+  animation: scroll 25s linear infinite;
+  gap: 3rem;
+}
+
+.companies-track:hover {
+  animation-play-state: paused;
+}
+
+.company-logo-card {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 1rem 2rem;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 50px;
+  backdrop-filter: blur(5px);
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.company-logo-card:hover {
+  transform: translateY(-3px);
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.company-icon {
+  font-size: 1.5rem;
+}
+
+.company-name {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--text-light);
+}
+
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(calc(-50% - 1.5rem)); }
+}
